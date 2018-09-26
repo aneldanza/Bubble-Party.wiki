@@ -12,4 +12,4 @@ Here are the **MVPs**:
 * Have a production ReadMe file
 
 ### Wireframes
-![](https://docs.google.com/document/d/1KHhVxolcnyiNczae_XSzvp2MhTzM7EBT4xN8ZEZeCmU/edit?usp=sharing)
+![](/Users/aneldanza/Desktop/images)
